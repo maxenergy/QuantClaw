@@ -45,7 +45,7 @@ jobs:
           done
 
       - name: Upload DEB package
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: quantclaw-deb-ubuntu-24.04
           path: |
